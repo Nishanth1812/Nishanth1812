@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100" viewBox="0 0 840 100" role="img" aria-label="Terminal: ls projects, with the project list below">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.p{font-size:16px;font-weight:700;fill:#ffb020}
+.c{font-size:16px;fill:#e6edf3}
+.h{font-size:12px;letter-spacing:2px;fill:#6e7681}
+.f{opacity:0;animation:f .35s ease-out both}
+@keyframes f{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.f{animation:none;opacity:1}}
+</style>
+<path d="M1 13 a12 12 0 0 1 12 -12 h814 a12 12 0 0 1 12 12 v21 h-838 z" fill="#161a20"/>
+<rect x="0.5" y="34" width="839" height="65" fill="#0b0d10"/>
+<line x1="0.5" y1="0" x2="0.5" y2="100" stroke="#262b33"/>
+<line x1="839.5" y1="0" x2="839.5" y2="100" stroke="#262b33"/>
+<circle cx="24" cy="24" r="6" fill="#2a2f38"/><circle cx="44" cy="24" r="6" fill="#2a2f38"/><circle cx="64" cy="24" r="6" fill="#2a2f38"/>
+<text x="420" y="29" font-size="12" fill="#8b949e" text-anchor="middle">zsh · ~/nishanth/projects</text>
+<g class="f" style="animation-delay:.1s">
+<text class="p" x="28" y="62">$</text><text class="c" x="50" y="62">ls projects</text>
+<text class="h" x="28" y="90">NAME</text><text class="h" x="262" y="90">WHAT IT DOES</text><text class="h" x="812" y="90" text-anchor="end">KEY NUMBER</text>
+</g>
+</svg>
