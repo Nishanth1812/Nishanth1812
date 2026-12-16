@@ -2,9 +2,11 @@
   <img src="assets/lights-out.svg" width="100%" alt="Five start lights come on one by one, then go out. Nishanth Devabathini." />
 </p>
 
-Hey, I'm Nishanth. I study CS (AI) at Amrita, Amritapuri, and ship Go and TypeScript at Heapvue, where I made Associate SDE 2 in six months. The rest of my time goes to side projects, a medical AI paper at WeKan, and running the ACM chapter on campus.
+I'm Nishanth. I study AI at Amrita, Amritapuri, and by day I ship Go and TypeScript at Heapvue, where I made Associate SDE 2 in six months. Outside of that: side projects, a medical AI paper at WeKan, and running the ACM chapter on campus.
 
-### Results
+### Grid order
+
+Four projects, in the order they line up.
 
 <p align="center">
   <img src="assets/results.svg" width="100%" alt="P1 F1 Telemetry Lab: 30 Hz to 10 viewers. P2 LE-SatCLR: 78.59% with 1% of labels. P3 BoloKhata: 488 tests. P4 Hireloop: 90 Go test files." />
@@ -21,7 +23,7 @@ Hey, I'm Nishanth. I study CS (AI) at Amrita, Amritapuri, and ship Go and TypeSc
 
 **Pit Wall**, my portfolio done as an F1 broadcast, and **ATOM**, an MCP server for AI agents.
 
-### Tools I reach for
+### Toolbox
 
 <img src="https://skillicons.dev/icons?i=go,py,ts,postgres,pytorch,fastapi,nextjs,react,docker,githubactions&theme=dark" alt="Go, Python, TypeScript, PostgreSQL, PyTorch, FastAPI, Next.js, React, Docker, GitHub Actions" />
 
