@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="Results: P1 F1 Telemetry Lab, P2 LE-SatCLR, P3 BoloKhata, P4 Hireloop">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.h{font-size:12px;font-weight:700;letter-spacing:3px;fill:#8b949e}
+.p{font-size:15px;font-weight:700;fill:#e10600;text-anchor:middle}
+.n{font-size:17px;font-weight:700;fill:#e6edf3}
+.l{font-size:13px;fill:#8b949e}
+.v{font-size:22px;font-weight:700;fill:#e6edf3;text-anchor:end}
+.c{font-size:12px;fill:#8b949e;text-anchor:end}
+.r{animation:r .5s ease-out both}
+.r2{animation-delay:.3s}.r3{animation-delay:.6s}.r4{animation-delay:.9s}
+@keyframes r{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.r{animation:none}}
+</style>
+<rect x="1" y="1" width="838" height="318" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="24" y="24" width="4" height="16" fill="#e10600"/>
+<text class="h" x="38" y="37">RESULTS · OWN PROJECTS · 2026</text>
+<g class="r"><rect x="24" y="58" width="792" height="56" rx="8" fill="#161b22"/><text class="p" x="56" y="91">P1</text><text class="n" x="96" y="83">F1 Telemetry Lab</text><text class="l" x="96" y="103">Live telemetry for a simulated race car</text><text class="v" x="796" y="86">30 Hz</text><text class="c" x="796" y="104">to 10 viewers · p95 ≤ 29.63 ms</text></g>
+<g class="r r2"><rect x="24" y="122" width="792" height="56" rx="8" fill="#161b22"/><text class="p" x="56" y="155">P2</text><text class="n" x="96" y="147">LE-SatCLR</text><text class="l" x="96" y="167">Satellite images with almost no labels</text><text class="v" x="796" y="150">78.59%</text><text class="c" x="796" y="168">with 1% of labels · +14.37 pts</text></g>
+<g class="r r3"><rect x="24" y="186" width="792" height="56" rx="8" fill="#161b22"/><text class="p" x="56" y="219">P3</text><text class="n" x="96" y="211">BoloKhata</text><text class="l" x="96" y="231">Voice credit ledger for kirana shops</text><text class="v" x="796" y="214">488</text><text class="c" x="796" y="232">tests · no write without a spoken yes</text></g>
+<g class="r r4"><rect x="24" y="250" width="792" height="56" rx="8" fill="#161b22"/><text class="p" x="56" y="283">P4</text><text class="n" x="96" y="275">Hireloop</text><text class="l" x="96" y="295">Job tracker that survives a crashed worker</text><text class="v" x="796" y="278">90</text><text class="c" x="796" y="296">Go test files · leased job queues</text></g>
+</svg>
