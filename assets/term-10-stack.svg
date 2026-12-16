@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="80" viewBox="0 0 840 80" role="img" aria-label="terminal">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .p{font-size:16px;font-weight:700;fill:#ffb020} .c{font-size:16px;fill:#e6edf3} .m{font-size:15px;fill:#8b949e} .h{font-size:12px;letter-spacing:2px;fill:#6e7681} .f{opacity:0;animation:f .4s ease-out both} @keyframes f{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}} .d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}.cur{animation:b 1s steps(1,end) infinite} @keyframes b{50%{opacity:0}} @media (prefers-reduced-motion:reduce){.f{animation:none;opacity:1}.cur{animation:none}}</style>
+<rect x="0.5" y="0" width="839" height="80" fill="#0b0d10"/>
+<line x1="0.5" y1="0" x2="0.5" y2="80" stroke="#262b33"/><line x1="839.5" y1="0" x2="839.5" y2="80" stroke="#262b33"/>
+<g class="f"><text class="p" x="28" y="36">$</text><text class="c" x="50" y="36">cat stack.txt</text></g>
+<g class="f d1"><text class="m" x="28" y="66">go · py · ts · postgres · pytorch · fastapi · nextjs · react · docker · githubactions</text></g>
+</svg>
