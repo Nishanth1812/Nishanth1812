@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Five start lights come on one by one, then go out. Nishanth Devabathini.">
-<defs><filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<defs>
+<filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#e10600" stop-opacity="0"/><stop offset="1" stop-color="#e10600"/></linearGradient>
+</defs>
 <style>
 .o{opacity:0;animation:6s infinite steps(1,end)}
 .a{animation-name:a}.b{animation-name:b}.c{animation-name:c}.d{animation-name:d}.e{animation-name:e}.f{animation-name:f}
@@ -9,11 +12,13 @@
 @keyframes d{0%{opacity:0}41%{opacity:1}70%,to{opacity:0}}
 @keyframes e{0%{opacity:0}53%{opacity:1}70%,to{opacity:0}}
 @keyframes f{0%{opacity:0}70%{opacity:1}95%,to{opacity:0}}
+.sweep{animation:sweep 3.2s linear infinite}
+@keyframes sweep{from{transform:translateX(-200px)}to{transform:translateX(840px)}}
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}
 .n{font-size:34px;font-weight:700;letter-spacing:6px;fill:#e6edf3}
 .s{font-size:15px;letter-spacing:1px;fill:#8b949e}
 .t{font-size:12px;font-weight:700;letter-spacing:3px;fill:#e10600}
-@media (prefers-reduced-motion:reduce){.o{animation:none}}
+@media (prefers-reduced-motion:reduce){.o,.sweep{animation:none}.sweep{transform:translateX(320px)}}
 </style>
 <rect x="1" y="1" width="838" height="218" rx="14" fill="#0d1117" stroke="#30363d"/>
 <rect x="236" y="26" width="368" height="68" rx="10" fill="#161b22" stroke="#30363d"/>
@@ -22,4 +27,6 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-ancho
 <text class="t o f" x="420" y="112">LIGHTS OUT</text>
 <text class="n" x="420" y="158">NISHANTH DEVABATHINI</text>
 <text class="s" x="420" y="190">Go · Python · TypeScript · and Formula 1 on Sundays</text>
+<rect x="0" y="210" width="840" height="3" fill="#21262d"/>
+<rect class="sweep" x="0" y="210" width="200" height="3" fill="url(#s)"/>
 </svg>
